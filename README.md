@@ -100,7 +100,8 @@ skipped with a warning; name collisions get a `_1`, `_2`… suffix.
 ### Backends
 
 - **`jev` (default)** — [TypeSafe AI](https://docs.typesafe.ai) Jev, cloud API.
-  Needs `TYPESAFE_API_KEY`. Highest accuracy (4/4 on the arXiv fixtures).
+  Needs `TYPESAFE_API_KEY`. Pinned to `jev-1.16.0` (LTSafe); override with
+  `model` in config or `TYPESAFE_DEFAULT_MODEL`. Highest accuracy (4/4 on the arXiv fixtures).
   **Batches automatically**: documents are packed into one `system_one` call
   (~256 tokens each, up to ~100 files per call in the 30k-token window), so
   classifying a folder costs one API call, not one per file.

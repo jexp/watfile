@@ -14,7 +14,7 @@ _BATCH_KEY_PREFIX = "doc"
 
 
 class JevClassifier(Classifier):
-    def __init__(self, model: str = "jev-latest") -> None:
+    def __init__(self, model: str = "jev-1.16.0") -> None:
         self._client = TypeSafeClient(model=model)
 
     def classify(

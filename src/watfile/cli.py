@@ -171,7 +171,7 @@ def _build_classifier(name: str, config) -> Classifier:
                 "Get a key at https://console.typesafe.ai/"
             )
         apply_config(config)
-        model = config.model or "jev-latest"
+        model = config.model or "jev-1.16.0"
         return JevClassifier(model=model)
     if name == "laya":
         return LayaClassifier(model=config.laya_model)
